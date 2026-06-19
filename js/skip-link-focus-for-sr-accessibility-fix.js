@@ -1,4 +1,4 @@
-<script>
+document.addEventListener('DOMContentLoaded', function () {
 (function () {
   function getHashFromElement(el) {
     var link = el.closest && el.closest('a[href^="#"]');
@@ -73,4 +73,4 @@
     focusHash(window.location.hash);
   });
 })();
-</script>
+});
